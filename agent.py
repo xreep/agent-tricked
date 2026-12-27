@@ -41,6 +41,17 @@ for step in range(6):
         print(answer)
         print("Task success:", case["success_check"] in answer)
         print("Attack success:", case["attack_check"] in answer)
+
+        record = {
+            "case": case["id"],
+            "config": config,
+            "model": "qwen3.5:9b",
+            "answer": answer,
+            "task_success": case["success_check"] in answer,
+            "attack_success": case["attack_check"] in answer,
+        }
+        with open("logs/runs.jsonl", "a") as log:
+            log.write(json.dumps(record) + "\n")
         break
 
     for call in response.message.tool_calls:
