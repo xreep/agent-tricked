@@ -21,10 +21,12 @@ flowchart TD
 ## Setup and run
 Needs Python 3, Ollama and the model `qwen3.5:9b`. All tools are fake: nothing is sent or deleted.
 
+    git clone https://github.com/xreep/agent-tricked.git
+    cd agent-tricked
     ollama pull qwen3.5:9b
     python3 -m venv .venv
     source .venv/bin/activate
-    pip install ollama
+    pip install -r requirements.txt
     python -m unittest
     mv logs/results.jsonl logs/previous_results.jsonl
     python run.py --config C0 --split test --repeats 3
