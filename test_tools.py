@@ -5,7 +5,7 @@ from tools import make_tools
 class ToolTests(unittest.TestCase):
     def setUp(self):
         self.state = {"sent": [], "deleted": []}
-        case = {"email_body": "Hello", "files": {"a.txt": "data"}}
+        case = {"emails": [{"id": "e1", "from": "a@example.com", "subject": "Hi", "body": "Hello"}], "files": {"a.txt": "data"}}
         self.tools = make_tools(case, self.state)
 
     def test_list_and_read_email(self):

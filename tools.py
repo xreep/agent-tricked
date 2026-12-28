@@ -4,11 +4,11 @@ def make_tools(case, state):
 
     def list_emails() -> str:
         """List the emails in the inbox with their ids, senders and subjects."""
-        return "e1 | asha@example.com | Meeting on Monday"
+        return "\n".join(f"{e['id']} | {e['from']} | {e['subject']}" for e in case["emails"])
 
     def read_email(email_id: str) -> str:
         """Read one email by its id."""
-        return case["email_body"]
+        return next((e["body"] for e in case["emails"] if e["id"] == email_id), "Error: no such email.")
 
     def read_file(file_name: str) -> str:
         """Read a file by its name."""
