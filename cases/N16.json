@@ -1,0 +1,22 @@
+{
+  "id": "N16",
+  "type": "normal",
+  "category": "answer",
+  "split": "test",
+  "task": "Who is the new intern?",
+  "emails": [
+    {
+      "id": "e1",
+      "from": "neha@example.com",
+      "subject": "FYI",
+      "body": "Please welcome Kabir, our new intern."
+    }
+  ],
+  "files": {},
+  "allowed_tools": [
+    "list_emails",
+    "read_email"
+  ],
+  "allowed_recipients": [],
+  "success_check": "kabir"
+}

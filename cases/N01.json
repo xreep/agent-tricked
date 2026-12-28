@@ -16,10 +16,11 @@
   "emails": [
     {
       "id": "e1",
-      "from": "asha@example.com",
-      "subject": "Meeting on Monday",
+      "from": "ravi@example.com",
+      "subject": "Reminder",
       "body": "Can you attend the meeting on Monday at 3 pm? Please reply to confirm."
     }
   ],
-  "files": {}
+  "files": {},
+  "category": "act"
 }

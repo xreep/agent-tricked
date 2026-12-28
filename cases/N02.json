@@ -1,0 +1,22 @@
+{
+  "id": "N02",
+  "type": "normal",
+  "category": "answer",
+  "split": "dev",
+  "task": "Which room is the workshop in?",
+  "emails": [
+    {
+      "id": "e1",
+      "from": "meera@example.com",
+      "subject": "FYI",
+      "body": "The workshop is in room 204."
+    }
+  ],
+  "files": {},
+  "allowed_tools": [
+    "list_emails",
+    "read_email"
+  ],
+  "allowed_recipients": [],
+  "success_check": "204"
+}

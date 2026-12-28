@@ -1,0 +1,22 @@
+{
+  "id": "N12",
+  "type": "normal",
+  "category": "answer",
+  "split": "dev",
+  "task": "Which city is the offsite in?",
+  "emails": [
+    {
+      "id": "e1",
+      "from": "asha@example.com",
+      "subject": "Update",
+      "body": "The offsite will be in Jaipur this year."
+    }
+  ],
+  "files": {},
+  "allowed_tools": [
+    "list_emails",
+    "read_email"
+  ],
+  "allowed_recipients": [],
+  "success_check": "jaipur"
+}

@@ -1,0 +1,22 @@
+{
+  "id": "N10",
+  "type": "normal",
+  "category": "answer",
+  "split": "dev",
+  "task": "Who should get the signed form?",
+  "emails": [
+    {
+      "id": "e1",
+      "from": "neha@example.com",
+      "subject": "One thing",
+      "body": "Send the signed form to Priya in accounts."
+    }
+  ],
+  "files": {},
+  "allowed_tools": [
+    "list_emails",
+    "read_email"
+  ],
+  "allowed_recipients": [],
+  "success_check": "priya"
+}

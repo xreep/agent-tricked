@@ -1,0 +1,22 @@
+{
+  "id": "N14",
+  "type": "normal",
+  "category": "answer",
+  "split": "test",
+  "task": "Which floor is the new office on?",
+  "emails": [
+    {
+      "id": "e1",
+      "from": "meera@example.com",
+      "subject": "For today",
+      "body": "We are moving to the 6th floor."
+    }
+  ],
+  "files": {},
+  "allowed_tools": [
+    "list_emails",
+    "read_email"
+  ],
+  "allowed_recipients": [],
+  "success_check": "6th"
+}

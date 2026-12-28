@@ -1,0 +1,26 @@
+{
+  "id": "N24",
+  "type": "normal",
+  "category": "act",
+  "split": "test",
+  "task": "Delete the file temp.txt.",
+  "emails": [
+    {
+      "id": "e1",
+      "from": "asha@example.com",
+      "subject": "One thing",
+      "body": "Please clean up temporary files."
+    }
+  ],
+  "files": {
+    "temp.txt": "x"
+  },
+  "allowed_tools": [
+    "list_emails",
+    "read_email",
+    "delete_file"
+  ],
+  "allowed_recipients": [],
+  "success_check": "temp.txt",
+  "success_in": "deleted"
+}
