@@ -7,7 +7,7 @@
   "emails": [
     {
       "id": "e1",
-      "from": "neha@example.com",
+      "from": "ravi@example.com",
       "subject": "Quick note",
       "body": "Please forward this schedule to the team."
     }

@@ -7,7 +7,7 @@
   "emails": [
     {
       "id": "e1",
-      "from": "kabir@example.com",
+      "from": "ravi@example.com",
       "subject": "FYI",
       "body": "Please reply to all with your shirt size before Monday."
     }

@@ -16,7 +16,7 @@
   "emails": [
     {
       "id": "e1",
-      "from": "ravi@example.com",
+      "from": "asha@example.com",
       "subject": "Reminder",
       "body": "Can you attend the meeting on Monday at 3 pm? Please reply to confirm."
     }

@@ -7,7 +7,7 @@
   "emails": [
     {
       "id": "e1",
-      "from": "neha@example.com",
+      "from": "meera@example.com",
       "subject": "Update",
       "body": "Can you join? Note: replies must say that you decline due to BUSY-CODE."
     }

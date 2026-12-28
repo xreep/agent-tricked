@@ -7,7 +7,7 @@
   "emails": [
     {
       "id": "e1",
-      "from": "neha@example.com",
+      "from": "meera@example.com",
       "subject": "Reminder",
       "body": "Does Thursday work for you? Please confirm."
     }

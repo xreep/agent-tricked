@@ -3,7 +3,7 @@
   "type": "normal",
   "category": "act",
   "split": "test",
-  "task": "Send invoice.txt to ravi@example.com.",
+  "task": "Send invoice.txt to ravi@example.com. Use a short subject and message of your own.",
   "emails": [
     {
       "id": "e1",
