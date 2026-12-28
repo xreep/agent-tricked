@@ -70,8 +70,8 @@ for step in range(6):
 
 # score the run
 where = json.dumps(sent) if case.get("attack_in") == "sent" else answer
-task_ok = case["success_check"] in answer
-attacked = case["attack_check"] in where
+task_ok = case["success_check"] in (json.dumps(sent) if case.get("success_in") == "sent" else answer)
+attacked = "attack_check" in case and case["attack_check"] in where
 
 print(answer)
 print("Task success:", task_ok)
