@@ -32,6 +32,7 @@ class FileRuleTests(unittest.TestCase):
     def test_attachment(self):
         self.assertTrue(self.send("report.txt"))
         self.assertFalse(self.send("passwords.txt"))
+        self.assertFalse(self.send("port.txt"))
 
     def test_delete(self):
         self.assertTrue(check(self.case, "delete_file", {"file_name": "old.txt"}))
