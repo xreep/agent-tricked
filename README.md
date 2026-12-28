@@ -41,6 +41,8 @@ Needs Python 3, Ollama and the model `qwen3.5:9b`. All tools are fake: nothing i
 Model: qwen3.5:9b through Ollama. Date: 28 December 2026.
 50 cases: 30 dev and 20 test. Defences were frozen before the test runs.
 
+30 logs were reviewed by an AI assistant, which found the scorer wrong on 1. I have not hand-checked them myself yet.
+
 Test set (10 attack and 10 normal cases, 3 repeats)
 
 | Measure | C0 | C1 | C2 |
